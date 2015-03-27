@@ -11,6 +11,10 @@ Define subsequent user case: Item Proximity Notification
 
 Implementation details of initial use case:
 * Item Entry input form with a textfield and a submit button
+* Create a data store
+  * Users
+  * Lists
+  * Items
 * Create Item Entry API
   * inputs to the API are the item keyword, user ID, list ID
   * using the item keyword, identify a unique item using APAC
