@@ -1,6 +1,6 @@
 Welcome to the actionList-apac wiki!
 
-**Use Case:** Item Entry
+**Use Case: Item Entry**
 * Present a simple Item Entry UI 
 * Add item to the list
 * Display item as now being in the list
