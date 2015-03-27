@@ -5,7 +5,7 @@ Welcome to the actionList-apac wiki!
 * Add item to the list
 * Display item as now being in the list
 
-Define subsequent user case: Item Proximity Notification
+**Use Case: Item Proximity Notification**
 * Present a simple Settings UI with a checkbox to enable / disable Proximity Notification
 * Receive notification when item in list is available when you are located within a certain proximity of a store that has the item
 
