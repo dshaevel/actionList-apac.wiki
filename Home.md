@@ -6,12 +6,13 @@ Welcome to the actionList-apac wiki!
 * Display item as now being in the list
 
 **Use Case: Item Proximity Notification**
-* Present a simple Settings UI with a checkbox to enable / disable Proximity Notification
+* Present a simple ActionList Settings UI
 * Receive notification when item in list is available when you are located within a certain proximity of a store that has the item
 
 Implementation details of initial use case:
-* Item Entry input form with a textfield and a submit button
-* Create a data store
+* Item Entry UI input form with a textfield and a submit button
+* ActionList Settings UI with a checkbox to enable / disable Proximity Notification
+* Create the ActionList data store
   * Users
   * Lists
   * Items
