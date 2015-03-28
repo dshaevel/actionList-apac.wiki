@@ -14,10 +14,18 @@ Welcome to the actionList-apac wiki!
   * Users
   * Lists
   * Items
-* Create Item Entry API
+* Create Item in a list API
+  * POST /list/:id/items
+  * request body:
+    {
+    }
   * inputs to the API are the item keyword, user ID, list ID
   * using the item keyword, identify a unique item using APAC
   * add unique item id to the appropriate list
+* Retrieve Items from a list API
+  * GET /list/:id/items
+* Retrieve Item details
+  * GET /item/:id
 * Item Entry UI Input Form
   * item keyword textfield
   * submit button
