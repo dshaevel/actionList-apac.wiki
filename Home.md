@@ -19,6 +19,7 @@ Welcome to the actionList-apac wiki!
   * request body:
 
     {
+        keyword: ""
     }
 
   * inputs to the API are the item keyword, user ID, list ID
