@@ -17,11 +17,9 @@ Welcome to the actionList-apac wiki!
 * Create Item in a list API
   * POST /list/:id/items
   * request body:
-
-    {
+    `{
         keyword: ""
-    }
-
+    }`
   * inputs to the API are the item keyword, user ID, list ID
   * using the item keyword, identify a unique item using APAC
   * add unique item id to the appropriate list
